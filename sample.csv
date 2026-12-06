@@ -1,0 +1,51 @@
+company_name,domain,stack_description,domain_authority,country,server_platform,hiring_status,source
+GitHub,github.com,Uses Amazon Web Services without Snyk,85,United States,GitHub Pages,Not hiring,https://docs.github.com/en/site-policy/privacy-policies/github-subprocessors
+Paypal,paypal.com,Uses Amazon Web Services without Snyk,80,France,Cloudflare,Not hiring,https://developer.paypal.com/braintree/in-person/legacy/reference/paypal-braintree-sub-processors/
+Cloudflare,cloudflare.com,Uses Amazon Web Services without Snyk,79,Global,Cloudflare,Not hiring,https://www.cloudflare.com/gdpr/subprocessors/cloudflare-services/
+HubSpot Sub Processors Page,hubspot.com,Uses Amazon Web Services without Snyk,76,United States,Apache,Not hiring,https://legal.hubspot.com/sub-processors-page
+Box,box.com,Uses Amazon Web Services without Snyk,75,United States,Cloudflare,Hiring (6 open roles),https://web.mktg.box.com/en-ca/legal/subprocessors
+OpenAI,openai.com,Uses Amazon Web Services without Snyk,75,United States,Nginx,Not hiring,https://openai.com/policies/sub-processor-list/
+Deloitte,deloitte.com,Uses Amazon Web Services without Snyk,74,United States,OpenResty,Hiring (9356 open roles),https://www.deloitte.com/nl/nl/legal/subprocessors.html
+Mailchimp,mailchimp.com,Uses Amazon Web Services without Snyk,74,United States,Envoy,Not hiring,https://mailchimp.com/legal/subprocessors/
+SurveyMonkey,surveymonkey.com,Uses Amazon Web Services without Snyk,74,United States,Nginx,Not hiring,https://de.surveymonkey.com/mp/legal/subprocessor-list/
+Qualtrics,qualtrics.com,Uses Amazon Web Services without Snyk,72,United States,Nginx,Hiring (10 open roles),https://www.qualtrics.com/subprocessor-list/
+Stripe,stripe.com,Uses Amazon Web Services without Snyk,71,United States,Nginx,Hiring (193 open roles),https://stripe.com/en-ch/legal/service-providers
+Jotform,jotform.com,Uses Amazon Web Services without Snyk,71,United States,Cloudflare,Not hiring,https://www.jotform.com/subprocessors/
+Semrush,semrush.com,Uses Amazon Web Services without Snyk,71,United States,Nginx,Not hiring,https://de.semrush.com/company/legal/sub-processors/
+Asana,asana.com,Uses Amazon Web Services without Snyk,69,United States,Netlify,Hiring (133 open roles),https://asana.com/it/terms/subprocessors
+Docker,docker.com,Uses Amazon Web Services without Snyk,69,United States,Cloudflare,Not hiring,https://www.docker.com/trust/privacy/sub-processors/
+Figma,figma.com,Uses Amazon Web Services without Snyk,69,United States,Nginx,Not hiring,https://www.figma.com/sub-processors/
+HackerOne,hackerone.com,Uses Amazon Web Services without Snyk,69,United States,Cloudflare,Not hiring,https://www.hackerone.com/terms/subprocessors
+DomainTools,domaintools.com,Uses Amazon Web Services without Snyk,68,United States,Chuck,Not hiring,https://trust.domaintools.com/subprocessors
+monday.com Legal Portal,monday.com,Uses Amazon Web Services without Snyk,68,Global,Cloudflare,Not hiring,https://monday.com/l/privacy/sub-processors-subsidiaries-support/
+Redis,redis.io,Uses Amazon Web Services without Snyk,68,United States,Cloudflare,Not hiring,https://redis.io/legal/subprocessors/
+SOPHOS,sophos.com,Uses Amazon Web Services without Snyk,68,United States,Amazon S3,Not hiring,https://www.sophos.com/en-gb/legal/sub-processor
+Sprout Social,sproutsocial.com,Uses Amazon Web Services without Snyk,68,United States,Pagely Ares,Not hiring,https://sproutsocial.com/de/legal/subprocessors/
+WP Engine,wpengine.com,Uses Amazon Web Services without Snyk,68,United States,Cloudflare,Not hiring,https://wpengine.com/legal/sub-processor-list
+Zapier,zapier.com,Uses Amazon Web Services without Snyk,68,United States,Nginx,Not hiring,https://zapier.com/legal/subprocessors
+Gallup.com,gallup.com,Uses Amazon Web Services without Snyk,67,United States,Microsoft IIS,Not hiring,https://www.gallup.com/329909/sub-processor.aspx
+Smartsheet,smartsheet.com,Uses Amazon Web Services without Snyk,67,United States,Cloudflare,Not hiring,https://jp.smartsheet.com/legal/subprocessors
+Credly,credly.com,Uses Amazon Web Services without Snyk,66,United States,Cowboy,Not hiring,https://info.credly.com/subprocessor-listing
+Twilio,twilio.com,Uses Amazon Web Services without Snyk,66,United States,Vercel,Not hiring,https://www.twilio.com/en-us/legal/sub-processors
+Okta,okta.com,Uses Amazon Web Services without Snyk,65,United States,Cloudflare,Hiring (490 open roles),https://www.okta.com/legal/trustandcompliance/subprocessors/
+Workable,workable.com,Uses Amazon Web Services without Snyk,65,Nigeria,Cloudflare,Hiring (181 open roles),https://www.workable.com/subprocessors
+Ahrefs,ahrefs.com,Uses Amazon Web Services without Snyk,65,Singapore,Cloudflare,Not hiring,https://ahrefs.com/legal/subprocessors-list
+Cloudinary,cloudinary.com,Uses Amazon Web Services without Snyk,65,Global,Cloudflare,Not hiring,https://cloudinary.com/trust/subprocessors
+Epic Online Services,epicgames.com,Uses Amazon Web Services without Snyk,65,United States,Cloudflare,Not hiring,https://onlineservices.epicgames.com/services/terms/subprocessors
+Freshworks,freshworks.com,Uses Amazon Web Services without Snyk,65,United States,Nginx,Not hiring,https://www.freshworks.com/privacy/sub-processor/
+Perplexity AI,perplexity.ai,Uses Amazon Web Services without Snyk,65,United States,Cloudflare,Not hiring,https://trust.perplexity.ai/subprocessors
+Twilio,segment.com,Uses Amazon Web Services without Snyk,65,United States,Nginx,Not hiring,https://www.twilio.com/en-us/legal/sub-processors
+Zoom,zoom.com,Uses Amazon Web Services without Snyk,65,United States,Apache,Not hiring,https://www.zoom.com/en/trust/subprocessors/?cms_guid=false
+Elastic,elastic.co,Uses Amazon Web Services without Snyk,64,United States,My Server,Hiring (285 open roles),https://www.elastic.co/agreements/external_subprocessors
+Airtable,airtable.com,Uses Amazon Web Services without Snyk,64,United States,Apache,Not hiring,https://www.airtable.com/company/subprocessors
+Branch,branch.io,Uses Amazon Web Services without Snyk,64,United States,Cloudflare,Not hiring,https://trust.branch.io/subprocessors
+ClickUp,clickup.com,Uses Amazon Web Services without Snyk,64,United States,Amazon CloudFront,Not hiring,https://clickup.com/terms/dpa/subprocessors
+DigitalOcean,digitalocean.com,Uses Amazon Web Services without Snyk,64,Global,Cloudflare,Not hiring,https://www.digitalocean.com/trust/subprocessors
+LangChain,langchain.com,Uses Amazon Web Services without Snyk,64,United States,Vercel,Not hiring,https://trust.langchain.com/subprocessors
+Proofpoint,proofpoint.com,Uses Amazon Web Services without Snyk,64,United States,Nginx,Not hiring,https://www.proofpoint.com/jp/legal/trust/subprocessors
+Cvent,cvent.com,Uses Amazon Web Services without Snyk,63,United States,Nginx,Not hiring,https://www.cvent.com/en/gdpr/cvents-affiliates-and-subprocessors
+Flipsnack,flipsnack.com,Uses Amazon Web Services without Snyk,63,United States,Flipsnackserver,Not hiring,https://legal.flipsnack.com/flipsnack-sub-processors
+Intercom,intercom.com,Uses Amazon Web Services without Snyk,63,United States,Nginx,Not hiring,https://www.intercom.com/legal/subprocessors-list
+LiveRamp UK,liveramp.com,Uses Amazon Web Services without Snyk,63,United States,Cloudflare,Not hiring,https://liveramp.com/uk/legal/gdpr-subprocessors
+SmartRecruiters,smartrecruiters.com,Uses Amazon Web Services without Snyk,62,United States,Cloudflare,Hiring (6707 open roles),https://cdn.smartrecruiters.com/legal/subprocessors/
+beehiiv,beehiiv.com,Uses Amazon Web Services without Snyk,62,United States,Cloudflare,Hiring (1 open roles),https://subprocessors.beehiiv.com/sub-processor-list
